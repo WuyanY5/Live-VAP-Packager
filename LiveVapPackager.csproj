@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8F0ACD5A-B5F3-4493-B3E3-18B55B6053F6}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>LiveVapPackager</RootNamespace>
+    <AssemblyName>Live VAP Packager V2.2</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <ApplicationIcon>Asher.ico</ApplicationIcon>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Compile Include="BatchPackager.cs" />
+    <EmbeddedResource Include="pinyin-syllables.txt">
+      <LogicalName>pinyin-data</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="pypinyin-LICENSE.txt">
+      <LogicalName>pypinyin-LICENSE</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
